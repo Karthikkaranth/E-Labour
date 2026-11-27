@@ -1,4 +1,4 @@
-                                   E-LABOUR: Digital Workforce Hiring Application
+                                   E-LABOUR: Web Based Hiring Application
 
 Overview
 E-LABOUR is a web-based labour hiring application designed to bridge the gap between contractors and workers through a user-friendly digital platform. The system enables contractors to post job opportunities and allows workers to search, view, and apply for available jobs efficiently. 
